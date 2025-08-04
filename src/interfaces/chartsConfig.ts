@@ -1,0 +1,31 @@
+export interface ChartsConfig {
+	id: string;
+	toolName: string;
+	chartName: string;
+	yAxialTitle: string;
+	maxSpec: number;
+	minSpec: number;
+	target: number;
+	max: number;
+	min: number;
+	ticksSteps: number;
+	isShowLegend: boolean;
+	chartTitleSize: number;
+	yTitleSize: number;
+	xLabelSize: number;
+	xSubLabelSize: number;
+	yLabelSize: number;
+	chartTitleWeight: number;
+	yTitleWeight: number;
+	xLabelWeight: number;
+	xSubLabelWeight: number;
+	yLabelWeight: number;
+	lineWidth: number;
+	pointRadius: number;
+	lineRadian: number;
+	xSubLabelAngle: number;
+	isShowXSubLabel: boolean;
+	breakLine: number;
+	createTime: Date;
+	updateTime: Date | null;
+}
